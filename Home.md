@@ -20,6 +20,7 @@ In addition to these changes, many, many smaller tweaks and fixes were included.
 Thanks to Dr. Sevan Part from Bartın University in Turkey, I've added the beginnings of a Turkish localization. This includes the addition of microtonal accidentals on Keyboard 5 (also available in the English localization) and the creation of a set of Turkish localized XML files in `control/tr/` and `cellfonts/tr/`. I do not have a mechanism added in yet for switching localizations but I plan to add one. In the meantime, the localization can be switched on line 8 of `initialization.js`:
 
 `localize('en'); // for English`
+
 `localize('tr'); // for Turkish`
 
 -- Toby Rush, 3-1-2019
